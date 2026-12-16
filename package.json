@@ -34,5 +34,13 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "overrides": {
+    "core-js-compat@3.20.2": {
+      "semver@7.0.0": "7.8.6"
+    },
+    "react-scripts@4.0.1": {
+      "semver@7.3.2": "7.8.6"
+    }
   }
 }
